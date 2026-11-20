@@ -13,7 +13,7 @@ Haybarn trust root.
 > Haybarn is **independent of and not endorsed by the DuckDB Foundation**.
 > DuckDB is a trademark of the DuckDB Foundation.
 
-This branch (`haybarn-2.0`) tracks Haybarn 2.0 (DuckDB v2.0.0); the 1.5 line
+This branch (`haybarn-2.0`) tracks Haybarn 2.0 (DuckDB v2.0.1); the 1.5 line
 lives on the `haybarn` branch.
 
 ## Installation
@@ -52,8 +52,8 @@ go mod tidy
 ## Versioning
 
 The version encodes the engine version in its second semver component, mirroring
-upstream: Haybarn/DuckDB `v2.0.0` → `v2.20000.x` (release candidates
-`v2.20000.0-rc.N`), `v1.5.6` → `v2.10506.x`.
+upstream: Haybarn/DuckDB `v2.0.1` → `v2.20001.x` (release candidates
+`v2.20001.0-rc.N`), `v2.0.0` → `v2.20000.x`, `v1.5.6` → `v2.10506.x`.
 
 ---
 

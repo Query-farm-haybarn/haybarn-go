@@ -40,7 +40,7 @@ Kept a **thin diff** over upstream for rebaseability:
 
 ```go
 db, _ := sql.Open("haybarn", "")
-// SELECT version()  -> v2.0.0
+// SELECT version()  -> v2.0.1
 // INSTALL <ext>; LOAD <ext>;  -> fetches from haybarn-extensions.query.farm,
 //   verifies against the Haybarn trust root; a DuckDB-signed extension is rejected.
 ```
